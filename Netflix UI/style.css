@@ -1,0 +1,2066 @@
+body {
+    color: white;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    background: linear-gradient(to left,
+            black,
+            darkred,
+            black)
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+
+/* main section */
+.net {
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    color: #E50914;
+    font-size: 50px;
+    margin-left: 10px;
+    margin-top: 8px;
+}
+
+.language {
+    margin-left: 940px;
+    margin-top: -40px;
+}
+
+.option {
+    width: 120px;
+    font-size: 17px;
+    height: 30px;
+    border-radius: 3px;
+    background: black;
+    color: white;
+}
+
+.sign {
+    background-color: red;
+    display: flex;
+    width: 80px;
+    height: 30px;
+    border-radius: 4px;
+    margin-left: 1070px;
+    margin-top: -30px;
+}
+
+.sign a {
+    text-decoration: none;
+    color: white;
+    position: relative;
+    width: 120px;
+    height: 90%;
+    font-size: 16px;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.head {
+    width: 100%;
+    height: 100vh;
+    padding: 10px 8%;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(Assets/IN-en-20250120-TRIFECTA-perspective_860a95da-c386-446e-af83-fef8ddd80803_small.jpg)
+}
+
+.text {
+    color: white;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    margin-top: 190px;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.text h1 {
+    line-height: 70px;
+}
+
+.text h3 {
+    padding-top: 20px;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.text h4 {
+    margin-top: 30px;
+    font-size: 15px;
+    text-align: center;
+    align-items: center;
+}
+
+.email input {
+    border-radius: 4px;
+    width: 360px;
+    height: 50px;
+    margin-top: 20px;
+    background: rgb(39, 37, 37);
+    border-color: white;
+    border-width: 0.9px;
+    color: red;
+    font-size: 20px;
+}
+
+.email input::placeholder {
+    color: white;
+    padding-left: 14px;
+    font-size: 17px;
+}
+
+.email button {
+    width: 180px;
+    height: 50px;
+    background: red;
+    border: none;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.email button i {
+    font-size: 21px;
+    font-weight: 600;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+/*trending section */
+.trending {
+    background-color: rgb(12, 0, 0);
+    padding-left: 70px;
+    padding-bottom: 90px;
+}
+
+.trending h1 {
+    color: white;
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    font-size: 25px;
+    padding-top: 20px;
+    padding-left: 20px;
+    margin-left: 60px;
+}
+
+.slider-container {
+    position: relative;
+    margin-left: 120px;
+    margin-top: 20px;
+    max-width: 1290px;
+    overflow: hidden;
+}
+
+.slider {
+    width: 900px;
+    display: flex;
+}
+
+.slider img {
+    width: 250px;
+    height: 290px;
+    border-radius: 9px;
+}
+
+.slide {
+    width: 100%;
+    margin-left: 50px;
+    height: auto;
+    transition: all ease 0.5s;
+}
+
+.slide:hover {
+    scale: 0.9;
+}
+
+button {
+    position: relative;
+    top: 50%;
+    background-color: transparent;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 1000;
+}
+
+.prev {
+    left: -15px;
+    float: right;
+    margin-top: -150px;
+    color: red;
+}
+
+.next {
+    right: -10px;
+    float: left;
+    margin-top: -150px;
+    color: red;
+}
+
+.one {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 30px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.one {
+    position: absolute;
+    z-index: 2;
+}
+
+.two {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 290px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.two {
+    position: absolute;
+    z-index: 2;
+}
+
+.three {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 550px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.three {
+    position: absolute;
+    z-index: 2;
+}
+
+.four {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 800px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.four {
+    position: absolute;
+    z-index: 2;
+}
+
+.five {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 1060px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.five {
+    position: absolute;
+    z-index: 2;
+}
+
+.six {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 1310px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.six {
+    position: absolute;
+    z-index: 2;
+}
+
+.seven {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 1570px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.seven {
+    position: absolute;
+    z-index: 2;
+}
+
+.eight {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 1830px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.eight {
+    position: absolute;
+    z-index: 2;
+}
+
+.nine {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 2090px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.nine {
+    position: absolute;
+    z-index: 2;
+}
+
+.ten {
+    font-size: 4rem;
+    bottom: 0.1rem;
+    left: 2320px;
+    font-size: 100px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 2px black;
+}
+
+.ten {
+    position: absolute;
+    z-index: 2;
+}
+
+.join {
+    margin-top: 40px;
+    display: grid;
+}
+
+.enjoy {
+    display: grid;
+    margin-top: 24px;
+    margin-right: 1080px;
+    margin-left: 90px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(162, 126, 220, 0.7), rgba(232, 145, 189, 0.7));
+}
+
+.enjoy h1 {
+    display: grid;
+    margin-left: -8px;
+    padding-top: 10px;
+}
+
+.enjoy h3 {
+    display: grid;
+    color: rgb(181, 175, 175);
+    margin-left: 15px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.desktop {
+    padding-left: 200px;
+    padding-top: 90px;
+    mix-blend-mode: color-burn;
+}
+
+.download {
+    display: table-caption;
+    position: relative;
+    margin-top: -280px;
+    margin-left: 400px;
+    margin-right: 750px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(162, 126, 220, 0.7), rgba(232, 145, 189, 0.7));
+}
+
+.download h1 {
+    display: grid;
+    margin-left: -8px;
+    padding-top: 10px;
+}
+
+.download h3 {
+    display: grid;
+    color: rgb(181, 175, 175);
+    margin-left: 15px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.d-icon {
+    padding-left: 230px;
+    padding-top: 80px;
+    mix-blend-mode: lighten;
+}
+
+.watch {
+    display: table-caption;
+    margin-top: -280px;
+    margin-left: 730px;
+    margin-right: 440px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(162, 126, 220, 0.7), rgba(232, 145, 189, 0.7));
+}
+
+.watch h1 {
+    display: grid;
+    margin-left: -8px;
+    padding-top: 10px;
+}
+
+.watch h3 {
+    display: grid;
+    color: rgb(181, 175, 175);
+    margin-left: 15px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.w-icon {
+    padding-left: 210px;
+    padding-top: 82px;
+}
+
+.kids {
+    display: table-caption;
+    margin-top: -280px;
+    margin-left: 1040px;
+    margin-right: 110px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgba(162, 126, 220, 0.7), rgba(232, 145, 189, 0.7));
+}
+
+.kids h1 {
+    display: grid;
+    margin-left: -8px;
+    padding-top: 10px;
+}
+
+.kids h3 {
+    display: grid;
+    color: rgb(181, 175, 175);
+    margin-left: 15px;
+    font-size: 15px;
+    margin-top: 20px;
+}
+
+.kids-icon {
+    padding-left: 240px;
+    padding-top: 93px;
+}
+
+/* frequently asked questions section */
+.asked {
+    background-color: rgb(12, 0, 0);
+    padding-bottom: 90px;
+}
+
+.asked h2 {
+    color: white;
+    padding-left: 140px;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.accordian {
+    margin: 10px auto;
+    width: 100%;
+    max-width: 1230px;
+}
+
+.accordian li {
+    list-style: none;
+    width: 100%;
+    padding: 5px;
+}
+
+.accordian li label {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: 500;
+    background: #303030;
+    margin-bottom: 2px;
+    cursor: pointer;
+    position: relative;
+}
+
+label::after {
+    content: '+';
+    font-size: 60px;
+    position: absolute;
+    font-weight: 100;
+    right: 20px;
+    transition: trasnform 0, 5s;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.accordian label:hover {
+    background-color: rgba(185, 184, 184, 0.596);
+    opacity: 0.6;
+    transition-delay: 1ms;
+    transition: ease-in-out;
+}
+
+.accordian .content {
+    background: #303030;
+    text-align: left;
+    padding: 0 20px;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s, padding 0.5s;
+    font-size: 20px;
+}
+
+.accordian input[type="radio"]:checked+label+.content {
+    max-height: 600px;
+    padding: 30px 20px;
+}
+
+.accordian input[type="radio"]:checked+label::after {
+    transform: rotate(135deg);
+}
+
+.ready {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 90px;
+    font-weight: 500;
+}
+
+.default-mail input {
+    background: rgb(39, 37, 37);
+    border-color: white;
+    border-width: 0.9px;
+    width: 550px;
+    height: 55px;
+    border-radius: 4px;
+    margin-top: 20px;
+    color: red;
+    font-size: 20px;
+}
+
+.default-mail input::placeholder {
+    color: white;
+    font-size: 16px;
+    padding-left: 20px;
+}
+
+.default-mail button {
+    background: red;
+    color: white;
+    width: 200px;
+    height: 55px;
+    border-radius: 5px;
+    border: none;
+    font-size: 25px;
+    text-align: center;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.default-mail button i {
+    font-size: 25px;
+    font-weight: 600;
+    text-align: center;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/*inquerry section */
+.querry {
+    background-color: rgb(12, 0, 0);
+    padding-bottom: 15px;
+}
+
+.querry h3 {
+    padding-left: 140px;
+    font-weight: 400;
+}
+
+.querry h3 span {
+    text-decoration: underline;
+}
+
+.querry-text-1 {
+    padding-top: 30px;
+}
+
+.querry-text-1 h4 {
+    padding-left: 140px;
+    padding-top: 20px;
+    font-weight: 350;
+    text-decoration: underline;
+}
+
+.querry-text-2 {
+    padding-left: 340px;
+    margin-top: -166px;
+}
+
+.querry-text-2 h4 {
+    padding-left: 140px;
+    padding-top: 20px;
+    font-weight: 350;
+    text-decoration: underline;
+}
+
+.querry-text-3 {
+    padding-left: 670px;
+    margin-top: -166px;
+}
+
+.querry-text-3 h4 {
+    padding-left: 140px;
+    padding-top: 20px;
+    font-weight: 350;
+    text-decoration: underline;
+}
+
+.querry-text-4 {
+    padding-left: 1000px;
+    margin-top: -166px;
+}
+
+.querry-text-4 h4 {
+    padding-left: 140px;
+    padding-top: 20px;
+    font-weight: 350;
+    text-decoration: underline;
+}
+
+.footer-lang {
+    margin-top: 120px;
+    margin-left: 140px;
+}
+
+.footer-lang p {
+    padding-top: 50px;
+    padding-bottom: 80px;
+}
+
+.options {
+    width: 120px;
+    font-size: 17px;
+    height: 30px;
+    border-radius: 3px;
+    background: black;
+    color: white;
+}
+
+
+/*BREAKPOINTS */
+
+@media (max-width:500px) {
+    .net {
+        font-size: 25px;
+        margin-left: -10px;
+    }
+
+    .head {
+        height: auto;
+    }
+
+    .language {
+        margin-top: -25px;
+        margin-left: 200px;
+    }
+
+    .option {
+        margin-left: -40px;
+        width: 68%;
+        font-size: 17px;
+        height: 30px;
+        border-radius: 3px;
+        background: black;
+        color: white;
+    }
+
+    .sign {
+        margin-left: 80%;
+    }
+
+    .text {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    .text h1 {
+        font-size: 50px;
+    }
+
+    .email input {
+        width: 100%;
+    }
+
+    .email button {
+        margin-top: 20px;
+    }
+
+    .slider-container {
+        position: relative;
+        margin-left: -20px;
+        margin-top: 20px;
+        max-width: 9000px;
+        overflow: hidden;
+    }
+
+    .join {
+        margin-left: -120px;
+    }
+
+    .enjoy {
+        display: inline-block;
+        margin-left: 70px;
+        padding-left: 90px;
+        position: relative;
+        justify-content: center;
+    }
+
+    .enjoy h1 {
+        margin-left: -90px;
+        font-size: 30px;
+    }
+
+    .enjoy h3 {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin-left: -100px;
+        font-size: 20px;
+    }
+
+    .download {
+        padding-left: 60px;
+        margin-left: -50px;
+        margin-top: 20px;
+        position: relative;
+        display: inline-block;
+    }
+
+    .download h1 {
+        margin-left: -65px;
+    }
+
+    .download h3 {
+        font-size: 20px;
+        margin-left: -46px;
+    }
+
+    .watch {
+        padding-left: 68px;
+        margin-left: -50px;
+        margin-top: 20px;
+        position: relative;
+        display: inline-block;
+    }
+
+    .watch h1 {
+        margin-left: -65px;
+    }
+
+    .watch h3 {
+        font-size: 20px;
+        margin-left: -46px;
+    }
+
+    .kids {
+        padding-left: 70px;
+        margin-left: -50px;
+        margin-top: 20px;
+        position: relative;
+        display: inline-block;
+    }
+
+    .kids h1 {
+        margin-left: -65px;
+    }
+
+    .kids h3 {
+        font-size: 20px;
+        margin-left: -46px;
+    }
+
+    .text h1 {
+        font-size: 60px;
+        font-weight: 500;
+    }
+
+    .text h3 {
+        font-size: 20px;
+    }
+
+    .text h4 {
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .asked h2 {
+        margin-left: -130px;
+        font-size: 25px;
+    }
+
+    .accordian li label {
+        font-size: 20px;
+    }
+
+    .default-mail input {
+        width: 90%;
+    }
+
+    .default-mail button {
+        margin-top: 10px;
+    }
+
+    .querry {
+        margin-left: -120px;
+    }
+
+    .querry-text-2 {
+        margin-top: 10px;
+        margin-left: -340px;
+    }
+
+    .querry-text-3 {
+        margin-top: 10px;
+        margin-left: -670px;
+    }
+
+    .querry-text-4 {
+        margin-top: 10px;
+        margin-left: -1000px;
+    }
+
+    .options {
+        margin-left: -10px;
+        width: 30%;
+        border-radius: 4px;
+        border: 2px solid white;
+    }
+}
+
+
+/* Netflix Intro Animation Styles */
+#netflix-intro-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: #000;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 1s;
+}
+
+#container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    overflow: hidden;
+}
+
+#container netflixintro {
+    display: block;
+    position: relative;
+    width: 300px;
+    height: 300px;
+    overflow: hidden;
+    animation-name: zoom-in;
+    animation-delay: 0.5s;
+    animation-duration: 3.5s;
+    animation-timing-function: ease-in;
+    animation-fill-mode: forwards;
+    background-size: 4000px;
+    background-position: -1950px 0;
+}
+
+#container netflixintro::before {
+    content: "";
+    position: absolute;
+    display: block;
+    background-color: #000000;
+    width: 150%;
+    height: 30%;
+    left: -25%;
+    bottom: -27%;
+    border-radius: 50%;
+    z-index: 5;
+    transform-origin: left center;
+    background-size: 4000px;
+    background-position: -1950px 0;
+}
+
+#container netflixintro[letter=N] {
+    transform-origin: 30% center;
+}
+
+#container netflixintro[letter=N] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 22.4%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=N] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1.2s;
+}
+
+#container netflixintro[letter=N] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=N] .helper-3 {
+    width: 19%;
+    height: 150%;
+    left: 40.5%;
+    top: -25%;
+    transform: rotate(-19.5deg);
+    box-shadow: 0px 0px 35px -12px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=N] .helper-3 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.8s;
+}
+
+#container netflixintro[letter=N] .helper-2 {
+    width: 19.5%;
+    height: 100%;
+    left: 57.8%;
+    top: 0;
+    transform: rotate(180deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=N] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+
+#container netflixintro[letter=E] {
+    transform-origin: 30% center;
+}
+
+#container netflixintro[letter=E] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 22%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=E] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1.2s;
+}
+
+#container netflixintro[letter=E] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=E] .helper-2 {
+    width: 17.5%;
+    height: 50%;
+    left: 38%;
+    top: -49px;
+    transform: rotate(270deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=E] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.8s;
+}
+
+#container netflixintro[letter=E] .helper-3 {
+    width: 17%;
+    height: 39%;
+    left: 33%;
+    top: 29%;
+    transform: rotate(-90deg);
+    box-shadow: 0px 0px 35px -12px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    animation-name: fading-out;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+}
+
+#container netflixintro[letter=E] .helper-3 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.6s;
+}
+
+#container netflixintro[letter=E] .helper-4 {
+    width: 17.5%;
+    height: 50%;
+    left: 38%;
+    top: 196px;
+    transform: rotate(270deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=E] .helper-4 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.4s;
+    animation-delay: 0.5s;
+}
+
+#container netflixintro[letter=T] {
+    transform-origin: center center;
+}
+
+#container netflixintro[letter=T] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 38%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=T] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+}
+
+#container netflixintro[letter=T] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=T] .helper-2 {
+    width: 17.5%;
+    height: 54%;
+    left: 39%;
+    top: -55px;
+    transform: rotate(270deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=T] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+
+#container netflixintro[letter=F] {
+    transform-origin: 30% center;
+}
+
+#container netflixintro[letter=F] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 22%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=F] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1.2s;
+}
+
+#container netflixintro[letter=F] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=F] .helper-2 {
+    width: 17.5%;
+    height: 50%;
+    left: 38%;
+    top: -49px;
+    transform: rotate(270deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=F] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.7s;
+}
+
+#container netflixintro[letter=F] .helper-3 {
+    width: 17%;
+    height: 39%;
+    left: 33%;
+    top: 29%;
+    transform: rotate(-90deg);
+    box-shadow: 0px 0px 35px -12px rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+    animation-name: fading-out;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+}
+
+#container netflixintro[letter=F] .helper-3 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+
+#container netflixintro[letter=L] {
+    transform-origin: 30% center;
+}
+
+#container netflixintro[letter=L] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 22%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=L] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.8s;
+}
+
+#container netflixintro[letter=L] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=L] .helper-2 {
+    width: 17.5%;
+    height: 50%;
+    left: 38%;
+    top: 196px;
+    transform: rotate(270deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=L] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.4s;
+}
+
+#container netflixintro[letter=I] {
+    transform-origin: center center;
+}
+
+#container netflixintro[letter=I] .helper-1 {
+    width: 19.5%;
+    height: 100%;
+    background-color: rgba(228, 9, 19, 0.5);
+    left: 38%;
+    top: 0;
+    transform: rotate(180deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=I] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1s;
+}
+
+#container netflixintro[letter=I] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=X] {
+    transform-origin: center center;
+}
+
+#container netflixintro[letter=X] .helper-1 {
+    width: 19%;
+    height: 150%;
+    left: 40.5%;
+    top: -25%;
+    transform: rotate(-19.5deg);
+    animation-name: fading-lumieres-box;
+    animation-duration: 2s;
+    animation-delay: 0.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro[letter=X] .helper-1 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2.5s;
+    animation-fill-mode: forwards;
+    animation-delay: 1.2s;
+}
+
+#container netflixintro[letter=X] .helper-1 .effect-brush [class*=fur-] {
+    bottom: 0;
+    height: 40%;
+}
+
+#container netflixintro[letter=X] .helper-2 {
+    width: 19%;
+    height: 150%;
+    left: 40.5%;
+    top: -25%;
+    transform: rotate(19.5deg);
+    overflow: hidden;
+}
+
+#container netflixintro[letter=X] .helper-2 .effect-brush {
+    animation-name: brush-moving;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-delay: 0.5s;
+}
+
+#container netflixintro [class*=helper-] {
+    position: absolute;
+}
+
+#container netflixintro [class*=helper-] .effect-brush {
+    position: absolute;
+    width: 100%;
+    height: 300%;
+    top: 0;
+    overflow: hidden;
+}
+
+#container netflixintro [class*=helper-] .effect-brush::before {
+    display: block;
+    content: "";
+    position: absolute;
+    background-color: #e40913;
+    width: 100%;
+    height: 70%;
+    box-shadow: 0px 0px 29px 24px #e40913;
+}
+
+#container netflixintro [class*=helper-] .effect-brush [class*=fur-] {
+    display: block;
+    position: absolute;
+    bottom: 10%;
+    height: 30%;
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-1 {
+    left: 0%;
+    width: 3.8%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 15%, rgba(0, 0, 0, 0) 81%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-2 {
+    left: 3.8%;
+    width: 2.8%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 10%, rgba(0, 0, 0, 0) 62%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-3 {
+    left: 6.6%;
+    width: 4.8%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 37%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-4 {
+    left: 11.4%;
+    width: 4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 23%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-5 {
+    left: 15.4%;
+    width: 4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 15%, rgba(0, 0, 0, 0) 86%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-6 {
+    left: 19.4%;
+    width: 2.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 27%, rgba(0, 0, 0, 0) 89%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-7 {
+    left: 21.9%;
+    width: 4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 20%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-8 {
+    left: 25.9%;
+    width: 2%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 30%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-9 {
+    left: 27.9%;
+    width: 4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 35%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-10 {
+    left: 31.9%;
+    width: 3.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 39%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-11 {
+    left: 35.4%;
+    width: 2%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 34%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-12 {
+    left: 37.4%;
+    width: 2.6%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 22%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-13 {
+    left: 40%;
+    width: 6%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 47%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-14 {
+    left: 46%;
+    width: 2%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 36%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-15 {
+    left: 48%;
+    width: 5.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 29%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-16 {
+    left: 53.5%;
+    width: 3%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 39%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-17 {
+    left: 56.5%;
+    width: 4.1%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 45%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-18 {
+    left: 60.6%;
+    width: 2.4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 34%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-19 {
+    left: 63%;
+    width: 4%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 47%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-20 {
+    left: 67%;
+    width: 1.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 27%, rgba(0, 0, 0, 0) 95%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-21 {
+    left: 68.5%;
+    width: 2.8%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 37%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-22 {
+    left: 71.3%;
+    width: 2.3%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 9%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-23 {
+    left: 73.6%;
+    width: 2.2%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 28%, rgba(0, 0, 0, 0) 92%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-24 {
+    left: 75.8%;
+    width: 1%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 37%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-25 {
+    left: 76.8%;
+    width: 2.1%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 28%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-26 {
+    left: 78.9%;
+    width: 4.1%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 34%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-27 {
+    left: 83%;
+    width: 2.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 21%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-28 {
+    left: 85.5%;
+    width: 4.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 39%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-29 {
+    left: 90%;
+    width: 2.8%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 30%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-30 {
+    left: 92.8%;
+    width: 3.5%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 19%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-brush .fur-31 {
+    left: 96.3%;
+    width: 3.7%;
+    background: linear-gradient(to bottom, #e40913 0%, #e40913 37%, rgba(0, 0, 0, 0) 100%);
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation-name: showing-lumieres;
+    animation-duration: 2s;
+    animation-delay: 1.6s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres [class*=lamp-] {
+    position: absolute;
+    display: block;
+    height: 100%;
+    box-shadow: 0px 0px 10px 0px rgba(228, 9, 19, 0.75);
+    background: var(--color);
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres [class*=lamp-]::before {
+    position: absolute;
+    content: " ";
+    display: block;
+    width: 100%;
+    height: 100%;
+    background: var(--color);
+    box-shadow: 0px 0px 10px 0px rgba(228, 9, 19, 0.75);
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-1 {
+    --color: #ff0100;
+    /* z: 6; */
+    left: 0.7%;
+    width: 1%;
+    animation-delay: 1.47s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-1::before {
+    left: 189%;
+    animation-delay: 1.28s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-2 {
+    --color: #ffde01;
+    left: 2.2%;
+    width: 1.4%;
+    animation-delay: 1.49s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-2::before {
+    left: 154%;
+    animation-delay: 0.96s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-3 {
+    --color: #ff00cc;
+    left: 5.8%;
+    width: 2.1%;
+    animation-delay: 0.49s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-3::before {
+    left: 96%;
+    animation-delay: 1.59s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-4 {
+    --color: #04fd8f;
+    left: 10.1%;
+    width: 2%;
+    animation-delay: 0.38s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-4::before {
+    left: 23%;
+    animation-delay: 0.42s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-5 {
+    --color: #ff0100;
+    left: 12.9%;
+    width: 1.4%;
+    animation-delay: 0.45s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-5::before {
+    left: 192%;
+    animation-delay: 0.22s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-6 {
+    --color: #ff9600;
+    left: 15.3%;
+    width: 2.8%;
+    animation-delay: 0.59s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-6::before {
+    left: 114%;
+    animation-delay: 1.93s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-7 {
+    --color: #0084ff;
+    left: 21.2%;
+    width: 2.5%;
+    animation-delay: 1s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-7::before {
+    left: 163%;
+    animation-delay: 0.89s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-8 {
+    --color: #f84006;
+    left: 25%;
+    width: 2.5%;
+    animation-delay: 1.47s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-8::before {
+    left: 113%;
+    animation-delay: 0.3s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-9 {
+    --color: #ffc601;
+    left: 30.5%;
+    width: 3%;
+    animation-delay: 1.25s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-9::before {
+    left: 97%;
+    animation-delay: 1.51s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-10 {
+    --color: #ff4800;
+    left: 36.3%;
+    width: 3%;
+    animation-delay: 0.74s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-10::before {
+    left: 67%;
+    animation-delay: 1.62s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-11 {
+    --color: #fd0100;
+    left: 41%;
+    width: 2.2%;
+    animation-delay: 0.48s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-11::before {
+    left: 10%;
+    animation-delay: 0.74s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-12 {
+    --color: #01ffff;
+    left: 44.2%;
+    width: 2.6%;
+    animation-delay: 1.15s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-12::before {
+    left: 188%;
+    animation-delay: 0.6s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-13 {
+    --color: #ffc601;
+    left: 51.7%;
+    width: 0.5%;
+    animation-delay: 0.18s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-13::before {
+    left: 56%;
+    animation-delay: 0.25s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-14 {
+    --color: #ffc601;
+    left: 52.1%;
+    width: 1.8%;
+    animation-delay: 0.77s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-14::before {
+    left: 31%;
+    animation-delay: 1.61s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-15 {
+    --color: #0078fe;
+    left: 53.8%;
+    width: 2.3%;
+    animation-delay: 0.32s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-15::before {
+    left: 194%;
+    animation-delay: 1.97s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-16 {
+    --color: #0080ff;
+    left: 57.2%;
+    width: 2%;
+    animation-delay: 0.41s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-16::before {
+    left: 102%;
+    animation-delay: 0.69s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-17 {
+    --color: #ffae01;
+    left: 62.3%;
+    width: 2.9%;
+    animation-delay: 0.08s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-17::before {
+    left: 143%;
+    animation-delay: 0.24s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-18 {
+    --color: #ff00bf;
+    left: 65.8%;
+    width: 1.7%;
+    animation-delay: 1.96s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-18::before {
+    left: 186%;
+    animation-delay: 0.46s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-19 {
+    --color: #a601f4;
+    left: 72.8%;
+    width: 0.8%;
+    animation-delay: 1.11s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-19::before {
+    left: 170%;
+    animation-delay: 0.95s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-20 {
+    --color: #f30b34;
+    left: 74.3%;
+    width: 2%;
+    animation-delay: 1.9s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-20::before {
+    left: 46%;
+    animation-delay: 0.4s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-21 {
+    --color: #ff00bf;
+    left: 79.8%;
+    width: 2%;
+    animation-delay: 1.55s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-21::before {
+    left: 148%;
+    animation-delay: 1.37s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-22 {
+    --color: #04fd8f;
+    left: 78.2%;
+    width: 2%;
+    animation-delay: 1.66s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-22::before {
+    left: 154%;
+    animation-delay: 0.35s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-23 {
+    --color: #01ffff;
+    left: 78.5%;
+    width: 2%;
+    animation-delay: 1.95s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-23::before {
+    left: 54%;
+    animation-delay: 0.53s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-24 {
+    --color: #a201ff;
+    left: 85.3%;
+    width: 1.1%;
+    animation-delay: 0.71s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-24::before {
+    left: 195%;
+    animation-delay: 1.74s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-25 {
+    --color: #ec0014;
+    left: 86.9%;
+    width: 1.1%;
+    animation-delay: 1.6s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-25::before {
+    left: 73%;
+    animation-delay: 1.88s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-26 {
+    --color: #0078fe;
+    left: 88.8%;
+    width: 2%;
+    animation-delay: 0.3s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-26::before {
+    left: 91%;
+    animation-delay: 1.15s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-27 {
+    --color: #ff0036;
+    left: 92.4%;
+    width: 2.4%;
+    animation-delay: 1.5s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-27::before {
+    left: 5%;
+    animation-delay: 1.45s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-28 {
+    --color: #06f98c;
+    left: 96.2%;
+    width: 2.1%;
+    animation-delay: 0.83s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-28::before {
+    left: 140%;
+    animation-delay: 1.08s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-1,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-3,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-5,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-7,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-9,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-11,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-13,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-15,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-17,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-19,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-21,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-23,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-25,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-27 {
+    animation-name: lumieres-moving-left;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-1::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-3::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-5::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-7::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-9::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-11::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-13::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-15::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-17::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-19::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-21::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-23::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-25::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-27::before {
+    animation-name: lumieres-moving-left;
+    animation-duration: 5.5s;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-2,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-4,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-6,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-8,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-10,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-12,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-14,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-16,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-18,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-20,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-22,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-24,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-26,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-28 {
+    animation-name: lumieres-moving-right;
+    animation-duration: 5s;
+    animation-fill-mode: forwards;
+}
+
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-2::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-4::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-6::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-8::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-10::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-12::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-14::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-16::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-18::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-20::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-22::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-24::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-26::before,
+#container netflixintro [class*=helper-] .effect-lumieres .lamp-28::before {
+    animation-name: lumieres-moving-right;
+    animation-duration: 5.5s;
+}
+
+@keyframes brush-moving {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-100%);
+    }
+}
+
+@keyframes fading-out {
+    0% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+@keyframes lumieres-moving-right {
+    0% {
+        transform: translate(0);
+    }
+
+    40% {
+        transform: translate(-10px) scaleX(1);
+    }
+
+    50% {
+        transform: translate(-60px);
+    }
+
+    100% {
+        transform: translate(-120px) scaleX(3);
+    }
+}
+
+@keyframes lumieres-moving-left {
+    0% {
+        transform: translate(0);
+    }
+
+    40% {
+        transform: translate(10px) scaleX(1);
+    }
+
+    50% {
+        transform: translate(60px);
+    }
+
+    100% {
+        transform: translate(120px) scaleX(3);
+    }
+}
+
+@keyframes zoom-in {
+    0% {
+        transform: scale(1);
+    }
+
+    100% {
+        transform: scale(15);
+    }
+}
+
+@keyframes showing-lumieres {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+@keyframes fading-lumieres-box {
+    0% {
+        background-color: rgba(228, 9, 19, 0.5);
+    }
+
+    100% {
+        background-color: rgba(228, 9, 19, 0);
+    }
+}
+
+@keyframes netflixFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes netflixFadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}

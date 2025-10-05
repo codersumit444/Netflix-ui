@@ -1,0 +1,427 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+}
+
+html,
+body {
+    max-width: 100% !important;
+    overflow-x: hidden !important;
+}
+
+.image {
+    width: 100%;
+    height: 108vh;
+    padding: 10px 8%;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(Assets/IN-en-20250120-TRIFECTA-perspective_860a95da-c386-446e-af83-fef8ddd80803_small.jpg)
+}
+
+.netflix {
+    font-family: "Netflix Sans", "Helvetica Neue", "Segoe UI", Roboto, Ubuntu, sans-serif;
+    color: red;
+    font-size: 50px;
+    margin-top: 8px;
+}
+
+.forms {
+    color: white;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-left: 490px;
+    margin-right: 390px;
+    padding-bottom: 15px;
+    margin-top: 5px;
+    background-color: rgba(22, 21, 21, 0.848);
+}
+
+.in {
+    padding-top: 20px;
+    margin-left: -200px;
+    font-size: 40px;
+    color: white;
+}
+
+.mobile input {
+    margin-top: 40px;
+    margin-left: -10px;
+    width: 330px;
+    height: 50px;
+    border-radius: 4px;
+    background: rgb(33, 32, 32);
+    border-width: 0.1px;
+    border-color: white;
+    font-size: 20px;
+    color: red;
+}
+
+.mobile ::placeholder {
+    padding-left: 15px;
+    font-size: 17px;
+    color: white;
+}
+
+.password input {
+    margin-top: 20px;
+    margin-left: -10px;
+    width: 330px;
+    height: 50px;
+    border-radius: 4px;
+    background: rgb(33, 32, 32);
+    border-width: 0.1px;
+    border-color: white;
+    font-size: 20px;
+    color: red;
+}
+
+.password ::placeholder {
+    padding-left: 15px;
+    font-size: 17px;
+    color: white;
+}
+
+.sign button {
+    margin-top: 20px;
+    width: 330px;
+    height: 50px;
+    background: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 20px;
+}
+
+.or {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.in-code button {
+    margin-top: 20px;
+    width: 330px;
+    height: 50px;
+    border-radius: 4px;
+    background: rgb(33, 32, 32);
+    border: none;
+}
+
+.in-code a {
+    font-size: 17px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.Forgot {
+    margin-top: 20px;
+    font-size: 15px;
+    font-weight: 400;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.Forgot a {
+    color: white;
+}
+
+.remember {
+    margin-top: 20px;
+    margin-left: -180px;
+    font-size: 15px;
+}
+
+.remember input {
+    accent-color: red;
+}
+
+.remember input[type=checkbox] {
+    transform: scale(2);
+}
+
+h3 {
+    font-size: 17px;
+    color: grey;
+    margin-top: 10px;
+    margin-left: -100px;
+}
+
+span a {
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+h4 {
+    margin-top: 15px;
+    font-size: 13px;
+    margin-left: -40px;
+    color: grey;
+}
+
+h4 span {
+    color: blue;
+    cursor: pointer;
+}
+
+.Learn {
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    padding-left: 30px;
+}
+
+.more {
+    margin-top: 10px;
+    color: blue;
+    margin-left: -230px;
+    cursor: pointer;
+}
+
+.policy {
+    color: whitesmoke;
+}
+
+.policy:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+.terms {
+    color: whitesmoke;
+}
+
+.terms:hover {
+    text-decoration: underline;
+    color: blue;
+}
+
+/*inquerry section */
+.querry {
+    background-color: black;
+    padding-bottom: 30px;
+    margin-top: -10px;
+}
+
+.querry h3 {
+    padding-top: 245px;
+    padding-left: 190px;
+    font-weight: 400;
+}
+
+.querry-text-1 {
+    padding-top: 30px;
+    padding-left: 130px;
+}
+
+.querry-text-1 h4 {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.querry-text-2 {
+    padding-left: 530px;
+    margin-top: -70px;
+}
+
+.querry-text-2 h4 {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.querry-text-3 {
+    padding-left: 880px;
+    margin-top: -70px;
+}
+
+.querry-text-3 h4 {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.querry-text-4 {
+    padding-left: 1230px;
+    margin-top: -35px;
+}
+
+.querry-text-4 h4 {
+    font-size: 15px;
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-lang {
+    padding-bottom: 80px;
+}
+
+.footer-lang select {
+    margin-top: 120px;
+    margin-left: 90px;
+    width: 110px;
+    height: 30px;
+    border-radius: 4px;
+    background: rgba(33, 32, 32, 0.677);
+    color: white;
+}
+
+/* BREAKPOINTS */
+@media (max-width:500px) {
+    .netflix {
+        margin-top: 30px;
+    }
+
+    .image {
+        background: black;
+        opacity: 1.9;
+    }
+
+    .forms {
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        margin-top: 90px;
+        margin-left: 10px;
+        margin-right: -0px;
+        background-color: rgba(22, 21, 21, 0.848);
+        padding-bottom: 20px;
+    }
+
+    .in {
+        margin-left: 0px;
+    }
+
+    .mobile input {
+        position: relative;
+        width: 90%;
+        margin-left: 0px;
+    }
+
+    .password input {
+        position: relative;
+        width: 90%;
+        margin-left: 0px;
+    }
+
+    .sign button {
+        position: relative;
+        width: 90%;
+        margin-left: 0px;
+    }
+
+    .in-code button {
+        position: relative;
+        width: 90%;
+        margin-left: 0px;
+    }
+
+    .Learn {
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        padding-left: 0px;
+        font-size: 10px;
+    }
+
+    .more {
+        margin-top: 10px;
+        color: blue;
+        margin-left: -200px;
+    }
+
+    .remember {
+        position: relative;
+        margin-left: -110px;
+    }
+
+    .new {
+        margin-left: -9px;
+        margin-top: 40px;
+    }
+
+    .Google {
+        text-align: center;
+        align-items: center;
+        justify-content: center;
+        margin-left: 2px;
+        padding-top: 30px;
+    }
+
+    .querry {
+        padding-top: 90px;
+    }
+
+    .querry h3 {
+        padding-top: 195px;
+        padding-left: 130px;
+        font-weight: 400;
+    }
+
+    .querry-text-1 {
+        padding-top: 30px;
+        padding-left: 90px;
+    }
+
+    .querry-text-1 h4 {
+        font-size: 15px;
+        color: white;
+        text-decoration: underline;
+    }
+
+    .querry-text-2 {
+        padding-left: 90px;
+        margin-top: 20px;
+    }
+
+    .querry-text-2 h4 {
+        font-size: 15px;
+        color: white;
+        text-decoration: underline;
+    }
+
+    .querry-text-3 {
+        padding-left: 90px;
+        margin-top: 20px;
+    }
+
+    .querry-text-3 h4 {
+        font-size: 15px;
+        color: white;
+        text-decoration: underline;
+    }
+
+    .querry-text-4 {
+        padding-left: 90px;
+        margin-top: 20px;
+    }
+
+    .querry-text-4 h4 {
+        font-size: 15px;
+        color: white;
+        text-decoration: underline;
+    }
+
+    .footer-lang select {
+        margin-top: 90px;
+        margin-left: 50px;
+        width: 110px;
+        height: 30px;
+        border-radius: 4px;
+        background: rgba(33, 32, 32, 0.677);
+        color: white;
+    }
+}
